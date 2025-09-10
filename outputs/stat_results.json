@@ -1,0 +1,21 @@
+{
+  "chi2_risk_by_season": {
+    "chi2": 3.0209731283818444,
+    "p": 0.08219413156656047,
+    "dof": 1
+  },
+  "ranksum_vigilance_by_risk": {
+    "U": 68002.0,
+    "p": 8.431265724019709e-19,
+    "n0": 458,
+    "n1": 449
+  },
+  "spearman_vigilance_ratintensity": {
+    "rho": -0.5,
+    "p": 0.6666666666666667
+  },
+  "spearman_vigilance_seconds_after_rat_arrival": {
+    "rho": 0.08555757268298661,
+    "p": 0.009941303072044225
+  }
+}
